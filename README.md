@@ -1,5 +1,7 @@
 # Propagplast · Catálogo y cotizador
 
+**Español** · [English](README.en.md) · [简体中文](README.zh-Hans.md)
+
 Una vitrina de productos promocionales para explorar formas de llavero, probar un logo sobre una referencia compatible y calcular una estimación por cantidad. El cliente puede continuar por WhatsApp con un resumen de su solicitud.
 
 ![Next.js](https://img.shields.io/badge/Next.js-App%20Router-10283d?logo=nextdotjs)
